@@ -61,6 +61,7 @@ Open-Source Intelligence (OSINT) encompasses the systematic identification, coll
 - [OSINT Industries](https://osint.industries/): Email/username/phone lookups
 - [Mugetsu](https://mugetsu.io/): X/Twitter username history & meme coin lookups
 - [Epieos](https://epieos.com/): Email address pivots and metadata (when available)
+- [UserSearch](https://usersearch.com/): Username, email and phone searches with premium OSINT data from multiple providers in one platform; some username checks need no account, while full access requires an account and premium data is paid.
 - [RocketReach](https://rocketreach.co/) / [Apollo](https://www.apollo.io/) / [Dropcontact](https://www.dropcontact.com/) : Enrichment and email pattern guessing
 
 ### People Search
